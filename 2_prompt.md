@@ -1,0 +1,1 @@
+create a system design doc for generic backend systems and admin ui service insurance specific use cases (supporting multiple lobs: motor(car/bike), health retail, health gmc, term life, credit life, embedded insurance / internet partnership, internationa travel, combi-insurance, etc)
